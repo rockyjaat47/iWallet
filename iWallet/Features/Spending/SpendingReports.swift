@@ -218,22 +218,31 @@ struct SpendingInsightsView: View {
     }
 
     private func categorySection(total: ExpenseTotal, entries: [ExpenseEntry]) -> some View {
-        let byCategory = Dictionary(grouping: entries, by: \.category)
-        let categories = byCategory.map { key, values in
-            CategoryTotal(name: key, amount: values.reduce(Decimal.zero) { $0 + $1.amount })
-        }.sorted { lhs, rhs in
-            lhs.amount == rhs.amount ? lhs.name.localizedStandardCompare(rhs.name) == .orderedAscending : lhs.amount > rhs.amount
+        let byCategory: [String: [ExpenseEntry]] = Dictionary(grouping: entries, by: { (entry: ExpenseEntry) -> String in entry.category })
+        var unsorted: [CategoryTotal] = []
+        for (key, values) in byCategory {
+            var sum = Decimal.zero
+            for value in values { sum += value.amount }
+            unsorted.append(CategoryTotal(name: key, amount: sum))
         }
+        let categories: [CategoryTotal] = unsorted.sorted { (lhs: CategoryTotal, rhs: CategoryTotal) -> Bool in
+            if lhs.amount == rhs.amount {
+                return lhs.name.localizedStandardCompare(rhs.name) == .orderedAscending
+            }
+            return lhs.amount > rhs.amount
+        }
+        let currency: String = total.currency
+        let totalAmount: Decimal = total.amount
         return Section {
-            ForEach(categories) { category in
+            ForEach(categories) { (category: CategoryTotal) in
                 VStack(alignment: .leading, spacing: 7) {
                     WalletMenuValues {
                         Text(category.name).font(.headline)
                     } trailing: {
-                        Text(category.amount, format: .currency(code: total.currency))
+                        Text(category.amount, format: .currency(code: currency))
                             .font(.subheadline.weight(.semibold).monospacedDigit())
                     }
-                    ProgressView(value: fraction(category.amount, of: total.amount))
+                    ProgressView(value: fraction(category.amount, of: totalAmount))
                         .tint(.teal)
                         .accessibilityHidden(true)
                 }

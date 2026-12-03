@@ -157,8 +157,8 @@ struct WalletPINStore: Sendable {
     private static func constantTimeEqual(_ candidate: Data, _ verifier: Data) -> Bool {
         guard candidate.count == verifier.count else { return false }
         var difference: UInt8 = 0
-        candidate.withUnsafeBytes { input in
-            verifier.withUnsafeBytes { stored in
+        candidate.withUnsafeBytes { (input: UnsafeRawBufferPointer) in
+            verifier.withUnsafeBytes { (stored: UnsafeRawBufferPointer) in
                 for index in 0..<input.count {
                     difference |= input[index] ^ stored[index]
                 }

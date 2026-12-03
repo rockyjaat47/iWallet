@@ -379,7 +379,8 @@ private final class SpendingViewModel {
 
     func dailyEntries(in entries: [ExpenseEntry]) -> [ExpenseEntry] {
         guard let end = Calendar.current.date(byAdding: .day, value: 1, to: day) else { return [] }
-        let inDay = entries.lazy.drop(while: { $0.occurredAt >= end }).prefix(while: { $0.occurredAt >= day })
+        let start = day
+        let inDay = entries.lazy.drop(while: { $0.occurredAt >= end }).prefix(while: { $0.occurredAt >= start })
         guard let book else { return Array(inDay) }
         return Array(inDay.filter { ExpenseOptions.matches($0.book, book) })
     }

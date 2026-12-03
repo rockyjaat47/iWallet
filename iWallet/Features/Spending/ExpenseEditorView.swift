@@ -272,7 +272,7 @@ struct ExpenseAlertImportView: View {
                                   onCancel: { self.reviewedDraft = nil }, onSave: onSave)
             } else {
                 Form {
-                    Section("Transaction Alert") {
+                    Section {
                         TextEditor(text: $alertText)
                             .frame(minHeight: 140)
                             .accessibilityLabel("Transaction Alert Text")
@@ -280,6 +280,8 @@ struct ExpenseAlertImportView: View {
                         PasteButton(payloadType: String.self) { values in
                             if let text = values.first { alertText = text }
                         }
+                    } header: {
+                        Text("Transaction Alert")
                     } footer: {
                         Text("Paste the text of a debit or purchase alert that you want to record. You can check the details before saving.")
                     }
