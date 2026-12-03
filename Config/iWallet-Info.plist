@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>iWallet</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(MARKETING_VERSION)</string>
+    <key>CFBundleVersion</key>
+    <string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Viewer</string>
+            <key>CFBundleURLName</key>
+            <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>iwallet</string>
+            </array>
+        </dict>
+    </array>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>NFCReaderUsageDescription</key>
+    <string>iWallet reads text and web links from NFC tags you choose to scan.</string>
+    <key>iWalletNFCEnabled</key>
+    <string>$(IWALLET_NFC_ENABLED)</string>
+    <key>iWalletSupportWhatsApp</key>
+    <string>$(IWALLET_SUPPORT_WHATSAPP)</string>
+    <key>NSCameraUsageDescription</key>
+    <string>iWallet uses the camera to scan barcodes and photograph the cards you choose to save.</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>iWallet uses Face ID to unlock your wallet and protect card numbers and barcodes.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>iWallet uses the microphone when you choose to dictate an order search.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>iWallet lets you choose photos to use as card faces or scan for card details.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>iWallet converts your speech into text when you choose to dictate an order search.</string>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <true/>
+        <key>UISceneConfigurations</key>
+        <dict/>
+    </dict>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>remote-notification</string>
+    </array>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UTExportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeIdentifier</key>
+            <string>com.iwallet.backup</string>
+            <key>UTTypeDescription</key>
+            <string>iWallet Encrypted Backup</string>
+            <key>UTTypeConformsTo</key>
+            <array>
+                <string>public.data</string>
+            </array>
+            <key>UTTypeTagSpecification</key>
+            <dict>
+                <key>public.filename-extension</key>
+                <array>
+                    <string>iwalletbackup</string>
+                </array>
+            </dict>
+        </dict>
+    </array>
+    <key>WalletAppGroup</key>
+    <string>$(IWALLET_APP_GROUP)</string>
+    <key>WalletCloudContainer</key>
+    <string>$(IWALLET_CLOUD_CONTAINER)</string>
+</dict>
+</plist>

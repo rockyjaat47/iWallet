@@ -1,0 +1,16 @@
+// Copy to LocalSigning.xcconfig. Register matching explicit identifiers in your developer account.
+DEVELOPMENT_TEAM = TEAMIDHERE
+IWALLET_BUNDLE_ID = com.yourcompany.iwallet
+
+// Enable all optional capabilities by uncommenting the following four lines together.
+// IWALLET_APP_GROUP = group.$(IWALLET_BUNDLE_ID)
+// IWALLET_CLOUD_CONTAINER = iCloud.$(IWALLET_BUNDLE_ID)
+// IWALLET_APP_ENTITLEMENTS = Config/iWallet.entitlements
+// IWALLET_WIDGET_ENTITLEMENTS = Config/iWalletWidget.entitlements
+
+// For a separately signed NFC-only profile, register NFC Tag Reading on the app ID.
+// IWALLET_NFC_ENABLED = YES
+// IWALLET_APP_ENTITLEMENTS = Config/iWalletNFC.entitlements
+
+// Set this in the ignored local configuration if you want a WhatsApp support link.
+// IWALLET_SUPPORT_WHATSAPP =

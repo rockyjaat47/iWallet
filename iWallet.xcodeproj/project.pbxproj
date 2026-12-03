@@ -1,0 +1,393 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		101000000000000000000001 /* iWalletWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 102000000000000000000002 /* iWalletWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		103000000000000000000001 /* Widget target proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10D000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10A000000000000000000002;
+			remoteInfo = iWalletWidget;
+		};
+		103000000000000000000002 /* App target proxy for unit tests */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10D000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10A000000000000000000001;
+			remoteInfo = iWallet;
+		};
+		103000000000000000000003 /* App target proxy for UI tests */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10D000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10A000000000000000000001;
+			remoteInfo = iWallet;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		104000000000000000000001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (101000000000000000000001 /* iWalletWidget.appex in Embed App Extensions */, );
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		102000000000000000000001 /* iWallet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		102000000000000000000002 /* iWalletWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = iWalletWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		102000000000000000000003 /* iWalletTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iWalletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		102000000000000000000004 /* iWalletUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iWalletUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		102000000000000000000005 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		102000000000000000000006 /* iWallet.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = iWallet.xcconfig; sourceTree = "<group>"; };
+		102000000000000000000007 /* iWalletWidget.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = iWalletWidget.xcconfig; sourceTree = "<group>"; };
+		102000000000000000000008 /* iWallet-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iWallet-Info.plist"; sourceTree = "<group>"; };
+		102000000000000000000009 /* iWalletWidget-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iWalletWidget-Info.plist"; sourceTree = "<group>"; };
+		10200000000000000000000A /* iWallet.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iWallet.entitlements; sourceTree = "<group>"; };
+		10200000000000000000000B /* iWalletWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iWalletWidget.entitlements; sourceTree = "<group>"; };
+		10200000000000000000000C /* LocalSigning.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = LocalSigning.example.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		105000000000000000000001 /* iWallet */ = {isa = PBXFileSystemSynchronizedRootGroup; path = iWallet; sourceTree = "<group>"; };
+		105000000000000000000002 /* iWalletWidget */ = {isa = PBXFileSystemSynchronizedRootGroup; path = iWalletWidget; sourceTree = "<group>"; };
+		105000000000000000000003 /* iWalletTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = iWalletTests; sourceTree = "<group>"; };
+		105000000000000000000004 /* iWalletUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = iWalletUITests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		106000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		106000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		106000000000000000000003 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		106000000000000000000004 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		107000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				105000000000000000000001 /* iWallet */,
+				105000000000000000000002 /* iWalletWidget */,
+				105000000000000000000003 /* iWalletTests */,
+				105000000000000000000004 /* iWalletUITests */,
+				107000000000000000000002 /* Config */,
+				107000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		107000000000000000000002 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				102000000000000000000005 /* Base.xcconfig */,
+				102000000000000000000006 /* iWallet.xcconfig */,
+				102000000000000000000007 /* iWalletWidget.xcconfig */,
+				10200000000000000000000C /* LocalSigning.example.xcconfig */,
+				102000000000000000000008 /* iWallet-Info.plist */,
+				102000000000000000000009 /* iWalletWidget-Info.plist */,
+				10200000000000000000000A /* iWallet.entitlements */,
+				10200000000000000000000B /* iWalletWidget.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		107000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				102000000000000000000001 /* iWallet.app */,
+				102000000000000000000002 /* iWalletWidget.appex */,
+				102000000000000000000003 /* iWalletTests.xctest */,
+				102000000000000000000004 /* iWalletUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10A000000000000000000001 /* iWallet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110000000000000000000002 /* Configurations for app */;
+			buildPhases = (
+				108000000000000000000001 /* Sources */,
+				106000000000000000000001 /* Frameworks */,
+				109000000000000000000001 /* Resources */,
+				104000000000000000000001 /* Embed App Extensions */,
+			);
+			buildRules = ();
+			dependencies = (10B000000000000000000001 /* Widget target dependency */, );
+			fileSystemSynchronizedGroups = (105000000000000000000001 /* iWallet */, );
+			name = iWallet;
+			productName = iWallet;
+			productReference = 102000000000000000000001 /* iWallet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		10A000000000000000000002 /* iWalletWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110000000000000000000003 /* Configurations for widget */;
+			buildPhases = (
+				108000000000000000000002 /* Sources */,
+				106000000000000000000002 /* Frameworks */,
+				109000000000000000000002 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (105000000000000000000002 /* iWalletWidget */, );
+			name = iWalletWidget;
+			productName = iWalletWidget;
+			productReference = 102000000000000000000002 /* iWalletWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		10A000000000000000000003 /* iWalletTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110000000000000000000004 /* Configurations for unit tests */;
+			buildPhases = (
+				108000000000000000000003 /* Sources */,
+				106000000000000000000003 /* Frameworks */,
+				109000000000000000000003 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (10B000000000000000000002 /* App target dependency */, );
+			fileSystemSynchronizedGroups = (105000000000000000000003 /* iWalletTests */, );
+			name = iWalletTests;
+			productName = iWalletTests;
+			productReference = 102000000000000000000003 /* iWalletTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		10A000000000000000000004 /* iWalletUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110000000000000000000005 /* Configurations for UI tests */;
+			buildPhases = (
+				108000000000000000000004 /* Sources */,
+				106000000000000000000004 /* Frameworks */,
+				109000000000000000000004 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (10B000000000000000000003 /* App target dependency */, );
+			fileSystemSynchronizedGroups = (105000000000000000000004 /* iWalletUITests */, );
+			name = iWalletUITests;
+			productName = iWalletUITests;
+			productReference = 102000000000000000000004 /* iWalletUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		10D000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					10A000000000000000000001 = {CreatedOnToolsVersion = 16.0; };
+					10A000000000000000000002 = {CreatedOnToolsVersion = 16.0; };
+					10A000000000000000000003 = {CreatedOnToolsVersion = 16.0; TestTargetID = 10A000000000000000000001; };
+					10A000000000000000000004 = {CreatedOnToolsVersion = 16.0; TestTargetID = 10A000000000000000000001; };
+				};
+			};
+			buildConfigurationList = 110000000000000000000001 /* Project configurations */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = 107000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 107000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10A000000000000000000001 /* iWallet */,
+				10A000000000000000000002 /* iWalletWidget */,
+				10A000000000000000000003 /* iWalletTests */,
+				10A000000000000000000004 /* iWalletUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		109000000000000000000001 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		109000000000000000000002 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		109000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		109000000000000000000004 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		108000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		108000000000000000000002 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		108000000000000000000003 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		108000000000000000000004 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		10B000000000000000000001 /* Widget target dependency */ = {isa = PBXTargetDependency; target = 10A000000000000000000002 /* iWalletWidget */; targetProxy = 103000000000000000000001 /* Widget target proxy */; };
+		10B000000000000000000002 /* App target dependency */ = {isa = PBXTargetDependency; target = 10A000000000000000000001 /* iWallet */; targetProxy = 103000000000000000000002 /* App target proxy for unit tests */; };
+		10B000000000000000000003 /* App target dependency */ = {isa = PBXTargetDependency; target = 10A000000000000000000001 /* iWallet */; targetProxy = 103000000000000000000003 /* App target proxy for UI tests */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10C000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 102000000000000000000005 /* Base.xcconfig */;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)", );
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		10C000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 102000000000000000000005 /* Base.xcconfig */;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		10C000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 102000000000000000000006 /* iWallet.xcconfig */;
+			buildSettings = {
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		10C000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 102000000000000000000006 /* iWallet.xcconfig */;
+			buildSettings = {
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		10C000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 102000000000000000000007 /* iWalletWidget.xcconfig */;
+			buildSettings = {
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		10C000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 102000000000000000000007 /* iWalletWidget.xcconfig */;
+			buildSettings = {
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		10C000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(IWALLET_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iWallet";
+			};
+			name = Debug;
+		};
+		10C000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(IWALLET_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iWallet";
+			};
+			name = Release;
+		};
+		10C000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(IWALLET_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = iWallet;
+			};
+			name = Debug;
+		};
+		10C00000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(IWALLET_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = iWallet;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		110000000000000000000001 /* Project configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                10C000000000000000000001 /* Debug */,
+                10C000000000000000000002 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+		110000000000000000000002 /* app configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                10C000000000000000000003 /* Debug */,
+                10C000000000000000000004 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+		110000000000000000000003 /* widget configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                10C000000000000000000005 /* Debug */,
+                10C000000000000000000006 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+		110000000000000000000004 /* unit tests configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                10C000000000000000000007 /* Debug */,
+                10C000000000000000000008 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+		110000000000000000000005 /* UI tests configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                10C000000000000000000009 /* Debug */,
+                10C00000000000000000000A /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+	};
+	rootObject = 10D000000000000000000001 /* Project object */;
+}

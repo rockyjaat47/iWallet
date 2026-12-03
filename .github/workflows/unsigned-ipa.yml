@@ -1,0 +1,42 @@
+name: Build unsigned iWallet IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle-id:
+        description: Bundle identifier for later signing
+        type: string
+        default: com.iwallet.local
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/unsigned-ipa.yml
+      - Config/**
+      - iWallet/**
+      - iWallet.xcodeproj/**
+      - iWalletWidget/**
+      - scripts/build-unsigned-ipa.sh
+
+permissions:
+  contents: read
+
+jobs:
+  unsigned-ipa:
+    runs-on: macos-26-intel
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build and package the unsigned iOS app
+        env:
+          IWALLET_CI_BUNDLE_ID: ${{ inputs['bundle-id'] || 'com.iwallet.local' }}
+        run: |
+          xcodebuild -version
+          ./scripts/build-unsigned-ipa.sh "$IWALLET_CI_BUNDLE_ID"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: iWallet-unsigned-ipa
+          path: build/export/iWallet-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14

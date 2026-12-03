@@ -1,0 +1,18 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Favorite Card": {
+      "comment": "The widget name and empty-state title."
+    },
+    "Favorite card barcode": {
+      "comment": "VoiceOver label for the barcode shown in the widget."
+    },
+    "Open or scan a favorite iWallet card.": {
+      "comment": "Description shown in the widget gallery."
+    },
+    "Open Settings in iWallet to show a favorite barcode.": {
+      "comment": "Instructions shown when the widget has no barcode."
+    }
+  },
+  "version": "1.0"
+}
